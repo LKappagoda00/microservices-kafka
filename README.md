@@ -282,5 +282,6 @@ lsof -ti:8081 | xargs kill -9
 ---
 
 ## Reference
+- GitHub: https://github.com/seshangamage/Microservices-Architectural-Patterns/tree/main/Kaffka-Example
 - Spring Cloud Gateway: https://spring.io/projects/spring-cloud-gateway
 - Apache Kafka KRaft: https://kafka.apache.org/documentation/#kraft
